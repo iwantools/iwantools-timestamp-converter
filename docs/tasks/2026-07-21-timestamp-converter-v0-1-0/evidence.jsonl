@@ -1,0 +1,3 @@
+{"id":"EV-20260721-001","at":"2026-07-21T09:50:36+08:00","kind":"verification","status":"passed","command":"pnpm typecheck && pnpm test && pnpm build","summary":"Vue/TypeScript 类型检查通过，8 项核心转换测试通过，Vite 生成 129.02 kB ESM adapter。","covers":["AC-01","AC-02"]}
+{"id":"EV-20260721-002","at":"2026-07-21T09:48:26+08:00","kind":"runtime_smoke","status":"passed","command":"Browser smoke test at http://127.0.0.1:4173/","summary":"秒时间戳自动识别、本地与 UTC 输出、UTC 切换、复制状态与剪贴板内容通过。","covers":["AC-02"]}
+{"id":"EV-20260721-003","at":"2026-07-21T09:49:30+08:00","kind":"runtime_smoke","status":"passed","command":"Browser responsive check at 390x844","summary":"移动端单栏布局、输入、结果卡片和操作按钮无重叠或关键溢出。","covers":["AC-02"]}

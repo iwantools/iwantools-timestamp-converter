@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-21-timestamp-converter-v0-1-0",
+  "title": "时间戳转换工具 v0.1.0 闭环交付",
+  "project": "iwantools-timestamp-converter",
+  "status": "in_progress",
+  "created_at": "2026-07-21T09:28:43+08:00",
+  "updated_at": "2026-07-21T09:51:27+08:00",
+  "scope": [
+    "成立独立的时间戳转换产品项目和 Git 仓库。",
+    "实现秒/毫秒时间戳与本地/UTC 日期时间双向转换。",
+    "交付带测试的 Custom Element Web adapter。",
+    "发布 v0.1.0 Release 并通过 SHA-256 固定接入 iwantools 官网。",
+    "完成官网生产验证、Operating Board 与 issue 收尾。"
+  ],
+  "out_of_scope": [
+    "IANA 时区数据库、日期计算、Cron 或批量转换。",
+    "账号、历史记录、后端 API、数据库、统计或广告。",
+    "重构官网现有小游戏、原型或 JSON Formatter。"
+  ],
+  "acceptance": [
+    {
+      "id": "AC-01",
+      "text": "核心转换正确覆盖秒、毫秒、负值、非法日期和范围边界。",
+      "status": "passed",
+      "evidence": ["EV-20260721-001"]
+    },
+    {
+      "id": "AC-02",
+      "text": "项目 typecheck、test、build 和浏览器交互验证通过。",
+      "status": "passed",
+      "evidence": ["EV-20260721-001", "EV-20260721-002", "EV-20260721-003"]
+    },
+    {
+      "id": "AC-03",
+      "text": "独立仓库 v0.1.0 已提交、tag、push 并创建含 adapter 的 GitHub Release。",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "AC-04",
+      "text": "官网固定校验并加载 adapter，构建与生产路径 smoke test 通过。",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "AC-05",
+      "text": "项目登记、task package、Operating Board 与 GitHub issue 状态闭环一致。",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "context": [
+    { "path": "AGENTS.md", "purpose": "项目规则与模块边界" },
+    { "path": "docs/PRD.md", "purpose": "首版产品范围与验收" },
+    { "path": "docs/SDD.md", "purpose": "技术决策与集成边界" },
+    { "path": "src/core/timestamp.ts", "purpose": "核心转换实现" },
+    { "path": "src/web/TimestampConverterElement.ce.vue", "purpose": "Web adapter 用户界面" }
+  ],
+  "issue": "https://github.com/iwantools/iwantools/issues/26",
+  "current_phase": "implementation",
+  "checkpoint": "核心实现、自审修复、8 项测试、typecheck、build 和桌面/移动浏览器交互已通过；等待创建远端仓库与 v0.1.0 Release。",
+  "next_action": "创建 GitHub 仓库，提交、tag、push 并发布 v0.1.0 adapter。"
+}
