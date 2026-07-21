@@ -16,9 +16,9 @@ iwantools 已发布 JSON Formatter，并在官网工具箱中把“时间戳转�
 - [x] 创建 Operating Board issue、项目目录、登记卡和任务包。
 - [x] 编写 PRD、SDD、发布说明与首版核心/UI 实现。
 - [x] 完成项目验证并修复发现的问题。
-- [ ] 创建远端仓库，完成 v0.1.0 commit、tag、push 和 Release。
-- [ ] 在官网接入固定 adapter，完成官网验证、提交、push 和部署。
-- [ ] 完成生产 smoke test、任务证据与 Board/issue 收尾。
+- [x] 创建远端仓库，完成 v0.1.0 commit、tag、push 和 Release。
+- [x] 在官网接入固定 adapter，完成官网验证、提交、push 和部署。
+- [x] 完成生产 smoke test、任务证据与 Board/issue 收尾。
 
 ## 验证计划
 
@@ -29,7 +29,7 @@ iwantools 已发布 JSON Formatter，并在官网工具箱中把“时间戳转�
 
 ## 检查点
 
-2026-07-21：核心实现完成。自审修复负毫秒向秒取整和公元 1–99 年构造边界；8 项测试、typecheck、build、桌面与 390px 移动浏览器检查通过。issue #26 为 Building。
+2026-07-21：任务闭环完成。核心边界测试、typecheck、build、桌面与移动检查通过；独立工具 v0.1.0 和官网 v0.4.0 已发布；生产页面、目录与 adapter 摘要验证通过；Operating Board 为 Done，issue #26 已关闭。
 
 ## 回退点
 
@@ -38,4 +38,4 @@ iwantools 已发布 JSON Formatter，并在官网工具箱中把“时间戳转�
 
 ## 下一步
 
-创建 GitHub 仓库，提交、tag、push 并发布 v0.1.0 adapter。
+无；任务已完成。
