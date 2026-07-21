@@ -5,7 +5,7 @@
   "project": "iwantools-timestamp-converter",
   "status": "in_progress",
   "created_at": "2026-07-21T09:28:43+08:00",
-  "updated_at": "2026-07-21T09:51:27+08:00",
+  "updated_at": "2026-07-21T11:37:04+08:00",
   "scope": [
     "成立独立的时间戳转换产品项目和 Git 仓库。",
     "实现秒/毫秒时间戳与本地/UTC 日期时间双向转换。",
@@ -34,20 +34,20 @@
     {
       "id": "AC-03",
       "text": "独立仓库 v0.1.0 已提交、tag、push 并创建含 adapter 的 GitHub Release。",
-      "status": "pending",
-      "evidence": []
+      "status": "passed",
+      "evidence": ["EV-20260721-004"]
     },
     {
       "id": "AC-04",
       "text": "官网固定校验并加载 adapter，构建与生产路径 smoke test 通过。",
-      "status": "pending",
-      "evidence": []
+      "status": "passed",
+      "evidence": ["EV-20260721-005"]
     },
     {
       "id": "AC-05",
       "text": "项目登记、task package、Operating Board 与 GitHub issue 状态闭环一致。",
       "status": "pending",
-      "evidence": []
+      "evidence": ["EV-20260721-006"]
     }
   ],
   "context": [
@@ -58,7 +58,7 @@
     { "path": "src/web/TimestampConverterElement.ce.vue", "purpose": "Web adapter 用户界面" }
   ],
   "issue": "https://github.com/iwantools/iwantools/issues/26",
-  "current_phase": "implementation",
-  "checkpoint": "核心实现、自审修复、8 项测试、typecheck、build 和桌面/移动浏览器交互已通过；等待创建远端仓库与 v0.1.0 Release。",
-  "next_action": "创建 GitHub 仓库，提交、tag、push 并发布 v0.1.0 adapter。"
+  "current_phase": "release_closeout",
+  "checkpoint": "独立项目 v0.1.0 与官网 v0.4.0 均已发布；生产页面、工具目录和 adapter 摘要验证通过；Operating Board 已进入 Review，issue 保持 OPEN。",
+  "next_action": "获得确认后将 Operating Board 从 Review 更新到 Done，再单独确认并关闭 GitHub issue #26，完成 task package。"
 }
